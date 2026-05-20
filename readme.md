@@ -1,68 +1,116 @@
-# Podcast Manager
+# Podcast Manager API
 
-## Descrição
+Projeto desenvolvido durante um desafio prático da DIO (Digital Innovation One), com foco em desenvolvimento backend utilizando Node.js e TypeScript sem frameworks.
 
-O Podcast Manager é uma aplicação inspirada no estilo da Netflix, que permite centralizar diferentes episódios de podcasts separados por categoria. Este projeto visa facilitar o acesso e a organização de episódios de podcasts em formato de vídeo, proporcionando uma experiência de navegação intuitiva e agradável para os usuários.
+---
 
-## Funcionalidades
+## Sobre o Projeto
 
-- **Listar os episódios de podcasts em sessões de categorias:** Os episódios são organizados em categorias como saúde, bodybuilder, mentalidade e humor, permitindo aos usuários explorar facilmente os conteúdos disponíveis.
-- **Filtrar episódios por nome de podcast:** Os usuários podem realizar buscas específicas por nome de podcast, facilitando o acesso aos episódios desejados.
+O objetivo deste projeto foi criar uma API simples para gerenciamento de podcasts, aplicando conceitos fundamentais de backend, organização de rotas, manipulação de dados e respostas HTTP.
 
-## Implementação
+Este projeto também contribui para a construção do meu portfólio profissional e evolução prática em desenvolvimento backend.
 
-### Listar os episódios de podcasts em sessões de categorias
-
-- **Endpoint:** `GET /list`
-- **Descrição:** Retorna uma lista de episódios de podcasts organizados por categorias.
-- **Exemplo de resposta:**
-
-```json
-[
-  {
-    "podcastName": "flow",
-    "episode": "CBUM - Flow #319",
-    "videoId": "pQSuQmUfS30",
-    "cover": "https://i.ytimg.com/vi/pQSuQmUfS30/maxresdefault.jpg",
-    "link": "https://www.youtube.com/watch?v=pQSuQmUfS30",
-    "categories": ["saúde", "esporte", "bodybuilder"]
-  },
-  {
-    "podcastName": "flow",
-    "episode": "RUBENS BARRICHELLO - Flow #339",
-    "videoId": "4KDGTdiOV4I",
-    "cover": "https://i.ytimg.com/vi/4KDGTdiOV4I/maxresdefault.jpg",
-    "link": "https://www.youtube.com/watch?v=4KDGTdiOV4I",
-    "categories": ["esporte", "corrida"]
-  }
-]
-```
-
-### Filtrar episódios por nome de podcast
-
-- **Endpoint:** `GET /episode?podcastName={nome}`
-- **Descrição:** Retorna uma lista de episódios de podcast com base no nome do podcast fornecido.
-- **Exemplo de requisição:** `GET /episode?podcastName=flow`
+---
 
 ## Tecnologias Utilizadas
 
-- **[TypeScript](https://www.typescriptlang.org/):** Linguagem de programação utilizada para o desenvolvimento do projeto.
-- **[Tsup](https://github.com/egoist/tsup):** Ferramenta de construção e empacotamento para projetos TypeScript.
-- **[Tsx](https://github.com/egoist/tsx):** Compilador TypeScript que suporta a construção de projetos.
-- **[Node.js](https://nodejs.org/):** Ambiente de execução JavaScript que permite executar código JavaScript do lado do servidor.
-- **[@types/node](https://www.npmjs.com/package/@types/node):** Pacote de definições de tipos para Node.js para auxiliar no desenvolvimento com TypeScript.
+* Node.js
+* TypeScript
+* tsx
+* HTTP nativo
+* File System (fs)
+* Git
+* GitHub
 
-## Como Utilizar
+---
 
-1. Clone este repositório.
-2. Instale as dependências usando `npm install`.
-3. Inicie o servidor executando `start:dev`.
-4. Acesse os endpoints fornecidos para listar os episódios de podcasts ou filtrá-los por nome de podcast.
+## Funcionalidades
 
-## Contribuição
+* Listagem de podcasts
+* Filtragem de episódios
+* Retorno de dados em JSON
+* Organização de rotas
+* Estrutura backend sem frameworks externos
 
-Contribuições são bem-vindas! Sinta-se à vontade para abrir problemas ou enviar solicitações de recebimento (pull requests) para melhorar este projeto.
+---
 
-## Licença
+## Estrutura do Projeto
 
-Este projeto está licenciado sob a [MIT License](LICENSE).
+### Objetivos do Projeto
+
+* Praticar desenvolvimento backend com Node.js
+* Utilizar TypeScript na construção da aplicação
+* Entender o funcionamento de APIs sem frameworks
+* Aprender organização de estrutura de projeto
+* Desenvolver um projeto para portfólio profissional
+
+---
+
+## Estrutura do Projeto
+
+```bash
+src/
+ ├── controllers/
+ ├── services/
+ ├── routes/
+ ├── models/
+ ├── utils/
+ └── server.ts
+```
+
+---
+
+## Como Executar o Projeto
+
+## Clonar o repositório
+
+```bash
+git clone LINK_DO_REPOSITORIO
+```
+
+## Entrar na pasta do projeto
+
+```bash
+cd nome-do-projeto
+```
+
+## Instalar dependências
+
+```bash
+npm install
+```
+
+## Executar o projeto
+
+```bash
+npm run start:dev
+```
+
+---
+
+## Aprendizados
+
+Durante o desenvolvimento deste projeto, foram praticados conceitos importantes como:
+
+* Criação de APIs REST
+* Estruturação de projetos backend
+* Uso de TypeScript
+* Manipulação de rotas e requisições HTTP
+* Versionamento com Git e GitHub
+
+---
+
+## Melhorias Futuras
+
+* Integração com banco de dados
+* Sistema de autenticação
+* Paginação de resultados
+* Melhor tratamento de erros
+* Documentação com Swagger
+
+---
+
+## Referência
+
+Projeto base disponibilizado pela DIO e pelo professor Felipe Aguiar.
+
